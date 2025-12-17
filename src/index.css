@@ -1,0 +1,28 @@
+@import "tailwindcss";
+@theme {
+  --color-plantation-50: #f2f7f4;
+  --color-plantation-100: #e1efe6;
+  --color-plantation-200: #c5dfd1;
+  --color-plantation-300: #9cc6b3;
+  --color-plantation-400: #6ea78f;
+  --color-plantation-500: #4a8971;
+  --color-plantation-600: #386e59;
+  --color-plantation-700: #2f5849;
+  --color-plantation-800: #29483d;
+  --color-plantation-900: #233b33;
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 0.6s ease-out forwards;
+}
